@@ -22,9 +22,9 @@
 
 * HEROKU_APP_NAME: Your Heroku app name, Name Must be unique
 
-* CONFIG_FILE_URL: Fill This in any text editor. Remove the` _____REMOVE_THIS_LINE_____=True` line and fill the variables. For details about config you can see [Here](https://github.com/The-ey3/mirrorbot#setting-up-config-file). Go to https://gist.github.com and paste your config data. Rename the file to `config.env` then create secret gist. Click on Raw, copy the link. This will be your `CONFIG_FILE_URL`. Refer to below images for clarity.
+* CONFIG_FILE_URL: Fill [This](https://gist.githubusercontent.com/The-ey3/6a08a68010a36c7ccba26aa1a7d2a271/raw/090c8ac59bf7689a2117e5eb2bd3eff5c672fcdf/config.env) in any text editor. Remove the` _____REMOVE_THIS_LINE_____=True` line and fill the variables. For details about config you can see [Here](https://github.com/The-ey3/mirrorbot#setting-up-config-file). Go to https://gist.github.com and paste your config data. Rename the file to `config.env` then create secret gist. Click on Raw, copy the link. This will be your `CONFIG_FILE_URL`. Refer to below images for clarity.
 
-steps 1 to 3
+![](https://i.ibb.co/30yvQrS/Example-Config-env.jpg)
 
 step 4
 
