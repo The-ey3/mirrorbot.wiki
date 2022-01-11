@@ -1,5 +1,5 @@
 # Pre-requisites
-* [Token Pickle](https://github.com/breakdowns/slam-mirrorbot#getting-google-oauth-api-credential-file)<br>
+* [Token Pickle](https://github.com/The-ey3/mirrorbot/blob/main/README.md#getting-google-oauth-api-credential-file)<br>
 * [Github account](https://github.com/login)<br>
 * [Heroku account](https://dashboard.heroku.com)<br>
    * Recommended to use 1 App in 1 Heroku account.
