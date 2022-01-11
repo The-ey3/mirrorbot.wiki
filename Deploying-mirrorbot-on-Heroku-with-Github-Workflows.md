@@ -12,17 +12,17 @@
 
 2. Go to Repository `Settings` -> `Secrets`
 
-secrets
+![](https://i.ibb.co/xLW6L34/Secrets.jpg)
 
-Add the below Required Variables one by one by clicking New Repository Secret everytime.
+3. Add the below Required Variables one by one by clicking `New Repository Secret` everytime.
 
-HEROKU_EMAIL: Heroku Account Email Id in which the above app will be deployed
+* HEROKU_EMAIL: Heroku Account Email Id in which the above app will be deployed
 
-HEROKU_API_KEY: Your Heroku API key, get it from https://dashboard.heroku.com/account
+* HEROKU_API_KEY: Your Heroku API key, get it from [Heroko Dashborad](https://dashboard.heroku.com/account)
 
-HEROKU_APP_NAME: Your Heroku app name, Name Must be unique
+* HEROKU_APP_NAME: Your Heroku app name, Name Must be unique
 
-CONFIG_FILE_URL: Fill This in any text editor. Remove the _____REMOVE_THIS_LINE_____=True line and fill the variables. For details about config you can see Here. Go to https://gist.github.com and paste your config data. Rename the file to config.env then create secret gist. Click on Raw, copy the link. This will be your CONFIG_FILE_URL. Refer to below images for clarity.
+* CONFIG_FILE_URL: Fill This in any text editor. Remove the` _____REMOVE_THIS_LINE_____=True` line and fill the variables. For details about config you can see [Here](https://github.com/The-ey3/mirrorbot#setting-up-config-file). Go to https://gist.github.com and paste your config data. Rename the file to `config.env` then create secret gist. Click on Raw, copy the link. This will be your `CONFIG_FILE_URL`. Refer to below images for clarity.
 
 steps 1 to 3
 
